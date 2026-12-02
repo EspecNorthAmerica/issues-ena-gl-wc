@@ -4,7 +4,7 @@
 
 * 2026.1202.0 | GUI:4.2.2 | API:3.6.7 | PLC:2026.1202.0 | 12/2/2026
   * OS: Combined GL/WC image, PLC no longer starts when it is not needed.
-  * OS: Security updates.
+  * OS: API ownership security updates.
   * GUI: Fix input labels for P300 settings/configuration/option page.
   * GUI: Add missing helpers for EGN model and series codes.
   * GUI: Auto select the series code from the model entry when no series code is selected.
