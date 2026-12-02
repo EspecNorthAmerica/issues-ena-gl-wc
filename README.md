@@ -2,6 +2,16 @@
 
 # Version history:
 
+* 2026.1202.0 | GUI:4.2.2 | API:3.6.7 | PLC:2026.1202.0 | 12/2/2026
+  * OS: Combined GL/WC image, PLC no longer starts when it is not needed.
+  * OS: Security updates.
+  * GUI: Fix input labels for P300 settings/configuration/option page.
+  * GUI: Add missing helpers for EGN model and series codes.
+  * GUI: Auto select the series code from the model entry when no series code is selected.
+  * PLC: Fix compressor alarm handling Fix compressor alarm handling for HP, LP, and Current interdependence.
+  * API: Fix incorrect alarm code for high side compressor discharge temp.
+* 2026.1130.1 | GUI:4.2.1 | API:3.6.5 | PLC:2026.1029.0 | 11/30/2026
+  * UI: Fix missing support for P300 Air speed controls.
 * 2026.1120.1 | GUI:4.2.0 | API:3.6.5 | PLC:2026.1029.0 | 11/20/2026 (Web Controller build)<br/>
   2026.1120.2 | GUI:4.2.0 | API:3.6.5 | PLC:2026.1029.0 | 11/20/2026 (GL  Controller build)
   * OS: Update NGINX to 1.26.3-3+deb13u11, Fixes:
