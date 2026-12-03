@@ -8,7 +8,7 @@
   * GUI: Fix input labels for P300 settings/configuration/option page.
   * GUI: Add missing helpers for EGN model and series codes.
   * GUI: Auto select the series code from the model entry when no series code is selected.
-  * PLC: Fix compressor alarm handling Fix compressor alarm handling for HP, LP, and Current interdependence.
+  * PLC: Fix compressor alarm handling for HP, LP, and Current interdependence.
   * API: Fix incorrect alarm code for high side compressor discharge temp.
 * 2026.1130.1 | GUI:4.2.1 | API:3.6.5 | PLC:2026.1029.0 | 11/30/2026
   * GUI: Fix missing support for P300 Air speed controls.
