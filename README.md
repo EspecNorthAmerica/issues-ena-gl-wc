@@ -2,6 +2,14 @@
 
 # Version history:
 
+* 2026.1208.0 | GUI:4.2.2 | API:3.6.7 | PLC:2026.1208.0 | 12/8/2026
+  * OS: Disable un-needed codesys services.
+  * GUI: Fix model number regex not allowing periods: EX: EGNX28-7.5NWL
+  * GUI: Add read-only service menu passcode.
+  * GUI: Add shortcut between set-mode and operation actions.
+  * GUI: Fix p300/scp220 showing invalid counter objects.
+  * GUI: Better handling of read only setup pages, instead of blocking clicks disables the inputs.
+  * PLC: Steam generator water temp control change (add it to humi steam output instead of max of the two).
 * 2026.1202.0 | GUI:4.2.2 | API:3.6.7 | PLC:2026.1202.0 | 12/2/2026
   * OS: Combined GL/WC image, PLC no longer starts when it is not needed.
   * OS: API ownership security updates.
