@@ -2,7 +2,7 @@
 
 # Version history:
 
-* 2026.1208.0 | GUI:4.2.2 | API:3.6.7 | PLC:2026.1208.0 | 12/8/2026
+* 2026.1208.0 | GUI:4.2.3 | API:3.6.7 | PLC:2026.1208.0 | 12/8/2026
   * OS: Disable un-needed codesys services.
   * GUI: Fix model number regex not allowing periods: EX: EGNX28-7.5NWL
   * GUI: Add read-only service menu passcode.
