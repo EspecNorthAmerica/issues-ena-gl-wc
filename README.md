@@ -1,7 +1,17 @@
 # Issue Tracker for GL and web controller.
 
 # Version history:
-
+* 2026.1216.1 | GUI:4.2.4 | API:3.6.9 | PLC:2026.1208.0 | 12/16/2026
+  * OS: Update codesys loading proceedure, capture project state properly for core dump viewing (required for API including core dump).
+  * OS: Add mender state script for version install logging, API/UI support TBD.
+  * API: Update backtrace report to include codesys coredump generated on exception when available, typically triggerd by a 0002 Alarm (PLC STOPPED).
+  * API: Fix P300 HMI's network settings and WC interaction.
+    * When the network was lost the 0.0.0.0 for address/netmask/gateway could reflect back and break the network settings.
+      This seemed to be related only to DHCP but user reports suggest it may be more widespread.
+    * Add many more IP address validation checks for settings entered into the P300.
+  * GUI: Add page for firmware update history, API support TBD.
+  * GUI: Now redirects to a shutdown page when server advertises it will shut down; this makes it much clearer what is happening and prevents nuisance alarms from being displayed.
+  * GUI: service/database did not disable the delete button in read-only mode, it does now.
 * 2026.1209.0 | GUI:4.2.3 | API:3.6.7 | PLC:2026.1208.0 | 12/9/2026
   * GUI: Fix model number regex not allowing periods: EX: EGNX28-7.5NWL
   * GUI: Add read-only service menu passcode.
